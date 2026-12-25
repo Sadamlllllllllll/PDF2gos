@@ -1,0 +1,40 @@
+Get PDF2gos on Google Play: https://play.google.com/store/apps/details?id=com.pdfgoes
+
+PDF2gos All-in-One PDF Tools Guide
+22 Free Tools: Scan, Compress, Merge, Split, Sign and More
+
+Disclosure: I am the owner/developer of PDF2gos. This guide is a first-party presentation of my own app, written honestly without fake claims.
+
+Website: https://pdf2gos.pages.dev/ (no sign-up, no watermark)
+
+ONE APP INSTEAD OF TEN
+
+Document work rarely needs just one tool. You scan a form, shrink it to fit an upload limit, add a signature, and attach a photo at an exact size in KB. PDF2gos puts all 22 of those tools in one place, in the Android app and on the website.
+
+THE 22 TOOLS, GROUPED BY JOB
+
+Scanning: 1. Scan to PDF  2. ID Card Scan
+Form photos and signatures: 3. Photo Size KB (exact KB)  4. Passport Photo  5. Signature KB  6. Photo Background
+PDF editing: 7. Compress PDF  8. Merge PDF  9. Split PDF  10. Edit PDF  11. PDF Pages  12. Sign PDF  13. Watermark PDF  14. Repair PDF (Flatten/Repair)  15. Convert PDF  16. Create PDF
+Text and reading: 17. Photo to Text (OCR)  18. Extract Text  19. PDF Viewer
+Images and documents: 20. Compress Image  21. Resize Image  22. Resume Maker
+
+THREE EVERYDAY WORKFLOWS
+
+1. Admission or job form: make a passport photo, set the photo and signature to the exact KB size the portal asks for, then submit.
+2. Paper to portal: scan the document to PDF, compress the PDF if it is over the upload limit, and share.
+3. Office file: merge several PDFs, sign the final copy, and add a watermark if it is confidential.
+
+WHY PDF2GOS
+
+- 22 tools together, so you do not install a separate app for each task
+- Exact KB sizing for photos and signatures, built for form portals
+- Website works without sign-up and without watermark: https://pdf2gos.pages.dev/
+- Built and maintained by its owner/developer
+
+GET PDF2GOS
+
+Google Play: https://play.google.com/store/apps/details?id=com.pdfgoes
+Website: https://pdf2gos.pages.dev/
+
+Keywords: pdf2gos, scan pdf, compress pdf, merge pdf, split pdf, sign pdf, photo size kb, signature kb, passport photo, pdf editor, ocr, resume maker, free pdf tools, no sign-up, no watermark
